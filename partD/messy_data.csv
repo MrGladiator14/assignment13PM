@@ -1,0 +1,21 @@
+id,name,age,salary,join_date,score,active,notes,department
+1,  John Doe  ,25,$50,000,2020-01-15,85.5,TRUE,  Good employee  ,Engineering
+2,Mary Smith,30,60,000,2019/03/20,92.0,False,  Excellent performance ,Marketing
+3,N/A,null,N/A,null,null,N/A,null,None,Sales
+4,,35,75,000,2021-06-10,78.5,True,  Needs training  ,Engineering
+5,None,28,$55,000,12/01/2020,88.0,TRUE,  Reliable  ,null
+6,  Mary Smith  ,30,60,000,03/20/2019,92.0,False,  Excellent performance ,Marketing
+7,Bob,40,80,000,2018-08-15,95.5,True,  Team player  ,Engineering
+8,Alice NULL,35,$70,000,invalid_date,82.0,null,  Good performer  ,Sales
+9,Charlie,NaN,90,000,2022/01/01,null,TRUE,  New hire  ,Engineering
+10,,25,$45,000,,75.0,False,  Intern  ,Marketing
+11,Diana,33,65,000,2020-05-15,88.5,TRUE,  Experienced  ,Sales
+12,Eve,null,$55,000,2019-11-30,91.0,True,  Senior staff  ,Engineering
+13,Frank,45,95,000,2017-03-25,93.5,True,  Manager  ,Marketing
+14,  Grace  ,29,58,000,2021-02-28,87.0,False,  Junior  ,null
+15,Henry,38,$85,000,2020-09-10,90.0,TRUE,  Lead developer  ,Engineering
+16,  Mary Smith  ,30,60,000,03/20/2019,92.0,False,  Excellent performance ,Marketing
+17,Ivy,27,$52,000,2022-06-15,80.5,True,  New graduate  ,Sales
+18,Jack,NaN,75,000,invalid_date,85.0,null,  Contract  ,Engineering
+19,  Karen  ,31,62,000,2021-08-20,89.5,TRUE,  Full-time  ,Marketing
+20,Leo,26,$48,000,,77.0,False,  Part-time  ,Sales

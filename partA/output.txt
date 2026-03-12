@@ -1,0 +1,38 @@
+
+warning: `VIRTUAL_ENV=/home/bryson/dev/week-3/assignment13AM/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Generating synthetic survey data...
+Generated 55 rows saved to 'survey_results.csv'
+
+Detecting issues...
+Found: 13 missing, 2 duplicates
+
+Cleaning data...
+Cleaned 51 rows saved to 'cleaned_survey.csv'
+Diagnostic report saved to 'data_quality_report.json'
+
+============================================================
+DATA CLEANING COMPARISON REPORT
+============================================================
+
+Metric                    Before          After           Change         
+----------------------------------------------------------------------
+Total Rows                55              51              -4
+Total Missing Values      13              13              +0
+Duplicate Rows            2               0               -2
+Memory Usage (KB)         15.3            10.6            -4.6
+
+Data Type Changes        
+  age: object -> float64
+  satisfaction_score: float64 -> float64
+  would_recommend: str -> str
+  service_quality: str -> str
+  response_time_days: object -> float64
+  monthly_spend: object -> float64
+  feedback_comments: str -> str
+
+Invalid Values Fixed     
+  age: 2 values
+  satisfaction_score: 2 values
+
+============================================================
+bryson@bryson-Nitro-15:~/dev/week-3/assignment13PM$ 

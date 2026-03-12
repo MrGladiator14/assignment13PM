@@ -1,0 +1,44 @@
+Q1 (Conceptual): 
+For 1M rows with 40% missing income data, I'd first analyze the missingness pattern. 
+If missing completely at random and the 40% doesn't bias my analysis, I might drop since I still have 600k rows. 
+But if missingness correlates with other variables (like lower income respondents avoiding the question), I'd fill to preserve sample representativeness. 
+I'd use median income for filling since it's robust to outliers and income is typically skewed. 
+For categorical subgroups, I'd use group-specific medians (e.g., median income by education level).
+
+Q2 (Coding):
+import pandas as pd
+import re
+
+def standardize_column(series):
+    return series.str.strip().str.lower().str.replace(r'\s+', ' ', regex=True).str.replace(r'[^a-z\s]', '', regex=True)
+
+# Test
+test_data = ['  Hello  World!! ', '  NEW YORK  ', 'san--francisco', '   MUMBAI   ']
+result = standardize_column(pd.Series(test_data))
+print(result)  # ['hello world', 'new york', 'san francisco', 'mumbai']
+
+Q3 (Debug):
+Bugs found and fixed:
+1. Price column has commas and "N/A" - need to clean and convert to numeric
+2. Category has inconsistent case and whitespace - need to standardize
+3. Date has multiple formats - need to parse flexibly
+4. Empty strings and None need handling
+
+Fixed code:
+import pandas as pd
+import numpy as np
+
+df = pd.DataFrame({
+    "price": ["1,500", "2000", "N/A", "3,200", "abc"],
+    "category": ["  Electronics ", "CLOTHING", "electronics", " Books", ""],
+    "date": ["15/03/2024", "2024-07-01", "22-Nov-2024", "01/10/2024", None],
+})
+
+# Fix price: remove commas, handle N/A/invalid, convert to numeric
+df['price'] = df['price'].str.replace(',', '').replace(['N/A', 'abc'], np.nan).astype(float)
+
+# Fix category: strip whitespace, lowercase, handle empty strings
+df['category'] = df['category'].str.strip().str.lower().replace('', np.nan)
+
+# Fix date: parse multiple formats, handle None
+df['date'] = pd.to_datetime(df['date'], format='mixed', errors='coerce')

@@ -1,0 +1,133 @@
+bryson@bryson-Nitro-15:~/dev/week-3/assignment13PM/partB$ uv run python test_profiler.py
+warning: `VIRTUAL_ENV=/home/bryson/dev/week-3/assignment13AM/.venv` does not match the project environment path `/home/bryson/dev/week-3/assignment13PM/.venv` and will be ignored; use `--active` to target the active environment instead
+
+================================================================================
+TEST DATASET 1: Mixed Types with Issues
+================================================================================
+
+============================================================
+DATAFRAME PROFILE SUMMARY
+============================================================
+Shape: (10, 8)
+Memory Usage: 0.00 MB
+
+Column               Type       Unique   Null%    Issues              
+----------------------------------------------------------------------
+id                   int64      10       0.0%                         
+name                 str        6        0.0%                         
+age                  int64      10       0.0%                         
+salary               int64      10       0.0%                         
+email                str        6        20.0%                        
+single_value         str        1        0.0%     single-value colum  
+high_cardinality     str        10       0.0%     high cardinality s  
+with_outliers        int64      9        0.0%                         
+
+                      ISSUES DETECTED                       
+------------------------------------------------------------
+• single_value: single-value column
+• high_cardinality: high cardinality strings
+============================================================
+
+✅ Profile generated successfully for Mixed Types with Issues
+   Shape: (10, 8)
+   Issues found: 2
+
+--------------------------------------------------------------------------------
+
+================================================================================
+TEST DATASET 2: Numeric Heavy
+================================================================================
+
+============================================================
+DATAFRAME PROFILE SUMMARY
+============================================================
+Shape: (100, 6)
+Memory Usage: 0.00 MB
+
+Column               Type       Unique   Null%    Issues              
+----------------------------------------------------------------------
+normal_dist          float64    100      0.0%                         
+skewed_dist          float64    100      0.0%     suspicious outlier  
+uniform_dist         float64    100      0.0%                         
+with_nulls           float64    94       6.0%     suspicious outlier  
+int_column           int64      66       0.0%                         
+float_column         float64    94       6.0%                         
+
+                      ISSUES DETECTED                       
+------------------------------------------------------------
+• skewed_dist: suspicious outliers (1 values > 3 std)
+• with_nulls: suspicious outliers (1 values > 3 std)
+============================================================
+
+✅ Profile generated successfully for Numeric Heavy
+   Shape: (100, 6)
+   Issues found: 2
+
+--------------------------------------------------------------------------------
+
+================================================================================
+TEST DATASET 3: String Heavy
+================================================================================
+
+============================================================
+DATAFRAME PROFILE SUMMARY
+============================================================
+Shape: (50, 7)
+Memory Usage: 0.02 MB
+
+Column               Type       Unique   Null%    Issues              
+----------------------------------------------------------------------
+product_codes        str        50       0.0%     high cardinality s  
+user_ids             str        50       0.0%     high cardinality s  
+emails               str        50       0.0%     high cardinality s  
+phone_numbers        str        50       0.0%     high cardinality s  
+addresses            str        50       0.0%     high cardinality s  
+categories           str        3        22.0%                        
+descriptions         str        50       0.0%     high cardinality s  
+
+                      ISSUES DETECTED                       
+------------------------------------------------------------
+• product_codes: high cardinality strings
+• user_ids: high cardinality strings
+• emails: high cardinality strings
+• phone_numbers: high cardinality strings
+• addresses: high cardinality strings
+• descriptions: high cardinality strings
+============================================================
+
+✅ Profile generated successfully for String Heavy
+   Shape: (50, 7)
+   Issues found: 6
+
+--------------------------------------------------------------------------------
+
+================================================================================
+TEST DATASET 4: Edge Cases
+================================================================================
+
+============================================================
+DATAFRAME PROFILE SUMMARY
+============================================================
+Shape: (20, 5)
+Memory Usage: 0.00 MB
+
+Column               Type       Unique   Null%    Issues              
+----------------------------------------------------------------------
+all_null             str        0        100.0%   high null percenta  
+empty_strings        str        1        0.0%     single-value colum  
+mixed_types          str        9        10.0%                        
+single_row_unique    int64      20       0.0%                         
+duplicates_only      str        1        0.0%     single-value colum  
+
+                      ISSUES DETECTED                       
+------------------------------------------------------------
+• all_null: high null percentage (100.0%)
+• empty_strings: single-value column
+• duplicates_only: single-value column
+============================================================
+
+✅ Profile generated successfully for Edge Cases
+   Shape: (20, 5)
+   Issues found: 3
+
+-----------------------------------------------------------

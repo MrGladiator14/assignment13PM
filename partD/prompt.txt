@@ -1,0 +1,40 @@
+Develop a robust Python function clean_dataframe(df) that performs automated data cleaning on a Pandas DataFrame and returns both the processed data and a structured metadata summary of the operations performed.
+
+Functional Requirements:
+
+Missing Value Standardization:
+
+Detect and replace the following strings with np.nan: 'N/A', '' (empty strings), 'null', and 'None'.
+
+Type Inference & Conversion:
+
+Iterate through object (string) columns.
+
+Attempt conversion to numeric types where possible.
+
+Attempt conversion to datetime objects for columns representing dates/times.
+
+Text Normalization:
+
+For all remaining string-based columns, apply consistent formatting:
+
+Strip leading/trailing whitespace.
+
+Convert all characters to lowercase.
+
+Deduplication:
+
+Identify and remove all exact duplicate rows.
+
+Output Requirements:
+The function must return a tuple containing:
+
+cleaned_df: The resulting Pandas DataFrame.
+
+summary_report: A dictionary (or JSON-like object) documenting:
+
+Number of missing values handled.
+
+Columns converted and their new types.
+
+Count of duplicate rows removed.

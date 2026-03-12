@@ -1,0 +1,56 @@
+customer_id,age,satisfaction_score,would_recommend,service_quality,response_time_days,monthly_spend,feedback_comments
+1,-5,4.0,Yes,Good,8.1,194.35,Good service
+2,200,4.0,Yes,Fair,2.3,133.93,Good service
+3,46.0,10.0,Yes,Excellent,9.0,68.35,Good service
+4,32,0.0,Yes,Excellent,5.6,315.9,Good service
+5,60.0,5.0,Yes,Good,8.2,354.9,Good service
+6,25.0,3.0,YES,Fair,9.0,57.46,Good service  
+7,78.0,5.0,Yes,Fair,3.5,280.44,Good service
+8,38.0,1.0,Yes,Good,1.5,151.92,Good service  
+9,56.0,2.0,No,Fair,2.7,340.33,
+10,,4.0,Yes,Fair,4.6,128.46,Good service
+11,36.0,,No,Excellent,8.3,360.92,Good service
+12,40.0,4.0,No,Fair,8.7,224.03,Good service
+13,,2.0,No,Fair,0.6,471.53,Good service
+14,28.0,2.0,YES,Good,5.4,111.88,Good service
+15,41.0,1.0,yes,  Good,4.5,203.48,Good service
+16,70.0,2.0,Yes,Poor,2.6,101.06,Good service
+17,53.0,5.0,Yes,Excellent,1.6,466.11,Good service
+18,,2.0,No,Fair,3.7,444.8,Good service  
+19,41.0,4.0,Yes,Fair,9.5,166.07,Good service
+20,20.0,4.0,yes,Poor,3.6,346.99,Good service
+21,39.0,4.0,Yes,Fair,5.4,417.75,Good service
+22,70.0,4.0,YES,Excellent,7.2,299.84,Good service
+23,19.0,5.0,Yes,Poor,4.0,288.34,unknown
+24,41.0,,No,Excellent,9.7,158.83,unknown
+25,61.0,1.0,Yes,Poor,9.6,91.9,
+26,47.0,,No,Poor,2.9,453.75,Good service  
+27,55.0,2.0,yes,Good,5.2,455.19,Good service
+28,19.0,4.0,NO,Excellent,3.4,334.9,Good service
+29,,2.0,Yes,  Fair,3.2,202.56,Good service
+30,38.0,2.0,YES,Fair,0.9,207.14,Good service
+31,50.0,4.0,No,Excellent,6.3,376.68,Good service
+32,29.0,5.0,No,Fair,5.3,N/A,
+33,75.0,2.0,No,Fair,1.0,N/A,Good service
+34,39.0,2.0,Yes,  Excellent,3.1,400.94,Good service
+35,78.0,4.0,No,Poor,9.1,338.91,
+36,61,2.0,Yes,Excellent,2.8,87.86,Good service
+37,42.0,2.0,Yes,Poor,1.9,122.73,
+38,66.0,4.0,No,Fair,5.1,454.35,Good service
+39,44.0,4.0,no,Fair,9.9,322.89,Good service
+40,76.0,1.0,Yes,Fair,2.8,54.14,Good service
+41,59,5.0,Yes,Good,6.9,95.66,Good service
+42,45.0,5.0,No,Poor,7.7,348.58,Good service
+43,77.0,,No,Good,2.8,52.28,Good service
+44,33.0,5.0,No,Good,7.4,122.36,unknown
+45,32,2.0,Yes,Excellent,4.0,296.93,Good service
+46,79.0,,Yes,Good,6.5,361.35,Good service
+47,79.0,4.0,Yes,Excellent,6.5,343.38,Good service
+48,64.0,4.0,yes,Excellent,5.6,150.92,Good service
+49,79.0,4.0,Yes,Good,1.4,370.48,Good service
+50,68.0,5.0,Yes,Poor,8.4,156.76,Good service
+5,60.0,5.0,Yes,Good,8.2,354.9,Good service
+21,39.0,4.0,Yes,Fair,5.4,417.75,Good service
+43,77.0,,No,Good,2.8,N/A,Good service
+28,19.0,4.0,No,Excellent,3.4,334.9,Good service
+19,41.0,4.0,Yes,  Fair,9.5,166.07,Good service

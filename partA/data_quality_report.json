@@ -1,0 +1,55 @@
+{
+  "total_rows": 55,
+  "total_missing": "13",
+  "missing_per_column": {
+    "customer_id": 0,
+    "age": 4,
+    "satisfaction_score": 6,
+    "would_recommend": 0,
+    "service_quality": 0,
+    "response_time_days": 0,
+    "monthly_spend": 3,
+    "feedback_comments": 0
+  },
+  "duplicate_count": "2",
+  "wrong_types": {
+    "age": {
+      "actual": "object",
+      "expected": "int64"
+    },
+    "satisfaction_score": {
+      "actual": "float64",
+      "expected": "int64"
+    },
+    "would_recommend": {
+      "actual": "str",
+      "expected": "object"
+    },
+    "service_quality": {
+      "actual": "str",
+      "expected": "object"
+    },
+    "response_time_days": {
+      "actual": "object",
+      "expected": "float64"
+    },
+    "monthly_spend": {
+      "actual": "object",
+      "expected": "float64"
+    },
+    "feedback_comments": {
+      "actual": "str",
+      "expected": "object"
+    }
+  },
+  "invalid_values": {
+    "age": {
+      "below_min": 1,
+      "above_max": 1
+    },
+    "satisfaction_score": {
+      "below_min": 1,
+      "above_max": 1
+    }
+  }
+}
